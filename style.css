@@ -53,8 +53,12 @@ body{
 }
 
 .btn-print{
+  display:inline-flex;
+  align-items:center;
   font:inherit;
   font-size:10.5pt;
+  text-decoration:none;
+  border-bottom:none;
   color:#6b5545;
   background:#fff;
   border:1px solid #d8d8d8;
@@ -64,7 +68,7 @@ body{
   transition:background .15s ease,border-color .15s ease;
 }
 
-.btn-print:hover{background:#fafafa;border-color:#bdbdbd}
+.btn-print:hover{background:#fafafa;border-color:#bdbdbd;color:#6b5545}
 .btn-print:active{background:#f0f0f0}
 .btn-print:focus-visible{outline:2px solid var(--accent-soft);outline-offset:2px}
 
