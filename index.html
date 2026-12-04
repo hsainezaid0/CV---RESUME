@@ -4,6 +4,8 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Zaid Hsaine — CV</title>
+<meta name="description" content="CV de Zaid Hsaine, étudiant ingénieur en informatique à l'EMSI, en échange à EPITECH Paris, en recherche d'alternance en cybersécurité pour 2027.">
+<meta name="author" content="Zaid Hsaine">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,400;0,700;0,900&display=swap" rel="stylesheet">
@@ -11,139 +13,176 @@
 </head>
 <body>
 
-  <div class="toolbar">
-    <span class="toolbar-label">CV / ZAID HSAINE</span>
-    <a class="btn-print" href="print-check.pdf" target="_blank" rel="noopener">Print / PDF</a>
+<div class="toolbar" role="toolbar" aria-label="Actions sur le CV">
+  <span class="toolbar-label">CV / ZAID HSAINE</span>
+  <div class="toolbar-actions">
+    <button type="button" class="btn" id="copy-mail" data-mail="hsainezaid@gmail.com">Copier l'e-mail</button>
+    <button type="button" class="btn" id="toggle-theme" aria-pressed="false">Mode sombre</button>
+    <button type="button" class="btn btn-primary" id="print-cv">Imprimer / PDF</button>
   </div>
+</div>
 
-<main class="page">
+<main class="page" id="cv">
 
-  <header>
-    <h1>ZAID HSAINE</h1>
-    <p class="tagline">Étudiant ingénieur en informatique en recherche d'alternance en cybersécurité (2027)</p>
-    <p class="contact">
-      Paris, France<span class="sep">|</span><a href="tel:+33759807331">+33 7 59 80 73 31</a><span class="sep">|</span><a href="mailto:hsainezaid@gmail.com">hsainezaid@gmail.com</a>
-    </p>
-    <p class="contact">
-      <a href="https://github.com/hsainezaid0">github.com/hsainezaid0</a><span class="sep">|</span><a href="https://zaidhsaine.com">zaidhsaine.com</a><span class="sep">|</span><a href="https://linkedin.com/in/hsainezaid-">linkedin.com/in/hsainezaid-</a>
-    </p>
+  <header class="banner">
+    <img class="photo" src="photo.jpg" alt="Photo de Zaid Hsaine" width="820" height="1093">
+    <div class="banner-text">
+      <h1>Zaid Hsaine</h1>
+      <p class="tagline">Étudiant ingénieur en informatique — recherche d'alternance en cybersécurité (2027)</p>
+      <p class="contact">
+        <span>Paris, France</span><span class="sep" aria-hidden="true">|</span><a href="tel:+33759807331">+33 7 59 80 73 31</a><span class="sep" aria-hidden="true">|</span><a href="mailto:hsainezaid@gmail.com">hsainezaid@gmail.com</a>
+      </p>
+      <p class="contact">
+        <a href="https://github.com/hsainezaid0" target="_blank" rel="noopener">github.com/hsainezaid0</a><span class="sep" aria-hidden="true">|</span><a href="https://zaidhsaine.com" target="_blank" rel="noopener">zaidhsaine.com</a><span class="sep" aria-hidden="true">|</span><a href="https://linkedin.com/in/hsainezaid-" target="_blank" rel="noopener">linkedin.com/in/hsainezaid-</a>
+      </p>
+    </div>
   </header>
 
-  <section>
+  <section class="reveal">
     <h2>Profil</h2>
     <p class="profil">Étudiant en 1<sup>re</sup> année du cycle ingénieur à l'EMSI, actuellement en échange académique à EPITECH Paris. Bases en sécurité réseau (IDS/IPS), administration système et programmation (Python, C), développées à travers des projets pratiques. Je recherche une alternance en cybersécurité à partir de septembre 2027, dans le cadre de ma 2<sup>e</sup> année du cycle ingénieur.</p>
   </section>
 
-  <section>
+  <section class="reveal">
     <h2>Formation</h2>
 
-    <div class="entry">
+    <article class="entry">
       <div class="entry-head">
-        <div class="entry-title">EMSI – 1<sup>re</sup> année du cycle ingénieur, en échange à EPITECH Paris</div>
-        <div class="entry-date">2026 – 2027</div>
+        <h3 class="entry-title">EMSI – 1<sup>re</sup> année du cycle ingénieur, <em>en échange à EPITECH Paris</em></h3>
+        <span class="entry-date">2026 – 2027</span>
       </div>
-      <div class="entry-sub">Pédagogie par projets : développement web, API REST, bases de données, résolution autonome de problèmes.</div>
-    </div>
+      <p class="entry-sub">Pédagogie par projets : développement web, API REST, bases de données, résolution autonome de problèmes.</p>
+    </article>
 
-    <div class="entry">
+    <article class="entry">
       <div class="entry-head">
-        <div class="entry-title">EMSI Fès – Classes préparatoires intégrées (1<sup>re</sup> et 2<sup>e</sup> années)</div>
-        <div class="entry-date">2024 – 2026</div>
+        <h3 class="entry-title">EMSI Fès – <em>Classes préparatoires intégrées (1<sup>re</sup> et 2<sup>e</sup> années)</em></h3>
+        <span class="entry-date">2024 – 2026</span>
       </div>
-      <div class="entry-sub">Mathématiques, programmation, raisonnement analytique et application de méthodes mathématiques à l'informatique.</div>
-    </div>
+      <p class="entry-sub">Mathématiques, programmation, raisonnement analytique et application de méthodes mathématiques à l'informatique.</p>
+    </article>
 
-    <div class="entry">
+    <article class="entry">
       <div class="entry-head">
-        <div class="entry-title">ITEIP Fès – Formation en cybersécurité (6 mois) – Certificat de fin de formation</div>
-        <div class="entry-date">Nov. 2023 – Avr. 2024</div>
+        <h3 class="entry-title">ITEIP Fès – <em>Formation en cybersécurité (6 mois), certificat de fin de formation</em></h3>
+        <span class="entry-date">Nov. 2023 – Avr. 2024</span>
       </div>
-      <div class="entry-sub">Fondamentaux de la cybersécurité et de la protection des systèmes numériques.</div>
-    </div>
+      <p class="entry-sub">Fondamentaux de la cybersécurité et de la protection des systèmes numériques.</p>
+    </article>
 
-    <div class="entry">
+    <article class="entry">
       <div class="entry-head">
-        <div class="entry-title">Baccalauréat Sciences Physiques – mention Assez bien <em>– Lycée qualifiant Youssef Ibn Tachafine, Fès</em></div>
-        <div class="entry-date">Juin 2023</div>
+        <h3 class="entry-title">Baccalauréat Sciences Physiques – <em>mention Assez bien, Lycée Youssef Ibn Tachafine, Fès</em></h3>
+        <span class="entry-date">Juin 2023</span>
       </div>
-    </div>
+    </article>
   </section>
 
-  <section>
+  <section class="reveal">
     <h2>Expérience professionnelle</h2>
 
-    <div class="entry">
+    <article class="entry">
       <div class="entry-head">
-        <div class="entry-title">Stagiaire informatique – Palais de justice, Fès (Maroc)</div>
-        <div class="entry-date">Juillet 2026 (1 mois)</div>
+        <h3 class="entry-title">Stagiaire informatique – <em>Palais de justice, Fès (Maroc)</em></h3>
+        <span class="entry-date">Juillet 2026 · 1 mois</span>
       </div>
       <ul>
         <li>Découverte de l'infrastructure informatique d'une administration publique et de ses outils d'administration.</li>
         <li>Initiation à la gestion des utilisateurs avec Active Directory et aux stratégies de groupe (GPO).</li>
         <li>Observation du déploiement et du suivi de la protection antivirus Kaspersky sur le parc.</li>
       </ul>
-    </div>
+    </article>
   </section>
 
-  <section>
+  <section class="reveal">
     <h2>Projets personnels et académiques</h2>
 
-    <div class="entry">
-      <div class="entry-title">Détection d'intrusions réseau <em>– Snort, Linux, TCP/IP</em></div>
+    <article class="entry">
+      <div class="entry-head">
+        <h3 class="entry-title">Détection d'intrusions réseau</h3>
+        <span class="entry-date">Snort · Linux · TCP/IP</span>
+      </div>
       <ul>
         <li>Installation et configuration de Snort en mode IDS sur une machine Linux pour surveiller le trafic d'un réseau de test.</li>
         <li>Écriture de règles de détection personnalisées ciblant les scans de ports et les attaques par déni de service (DoS).</li>
-        <li>Simulation de scénarios d'attaque pour valider les règles, puis analyse des alertes générées et ajustement des règles pour limiter les faux positifs.</li>
+        <li>Simulation de scénarios d'attaque pour valider les règles, puis analyse des alertes et ajustement pour limiter les faux positifs.</li>
       </ul>
-    </div>
+    </article>
 
-    <div class="entry">
-      <div class="entry-title">HireLoop – Plateforme d'offres d'emploi (projet EPITECH) <em>– Python, JavaScript, SQLite</em></div>
+    <article class="entry">
+      <div class="entry-head">
+        <h3 class="entry-title">HireLoop – <em>plateforme d'offres d'emploi (projet EPITECH)</em></h3>
+        <span class="entry-date">Python · JavaScript · SQLite</span>
+      </div>
       <ul>
         <li>Conception de la base de données relationnelle (offres, entreprises, utilisateurs, candidatures) et développement d'une API REST (CRUD).</li>
         <li>Front-end en JavaScript : recherche et filtrage des offres, dépôt de candidature et suivi des candidatures par l'utilisateur.</li>
-        <li>Authentification et gestion des rôles candidat / administrateur, espace d'administration des offres et documentation du projet (README).</li>
+        <li>Authentification et gestion des rôles candidat / administrateur, espace d'administration des offres et documentation (README).</li>
       </ul>
-    </div>
+    </article>
 
-    <div class="entry">
-      <div class="entry-title">Portfolio personnel <em>– HTML, CSS, JavaScript</em></div>
+    <article class="entry">
+      <div class="entry-head">
+        <h3 class="entry-title">Portfolio personnel</h3>
+        <span class="entry-date">HTML · CSS · JavaScript</span>
+      </div>
       <ul>
         <li>Site responsive de cinq pages avec une interface inspirée d'un terminal, des animations et un formulaire de contact.</li>
         <li>Déploiement sur GitHub Pages avec un nom de domaine personnalisé (zaidhsaine.com), code versionné sur GitHub.</li>
       </ul>
-    </div>
+    </article>
 
-    <div class="entry">
-      <div class="entry-title">Chiffrements de César et de Vigenère <em>– Python</em></div>
+    <article class="entry">
+      <div class="entry-head">
+        <h3 class="entry-title">Chiffrements de César et de Vigenère</h3>
+        <span class="entry-date">Python</span>
+      </div>
       <ul>
         <li>Scripts de chiffrement et de déchiffrement avec clés personnalisées, pour comprendre les bases de la cryptographie classique.</li>
       </ul>
-    </div>
+    </article>
 
-    <div class="entry">
-      <div class="entry-title">Système de parking intelligent <em>– Arduino Uno, C/C++, capteurs</em></div>
+    <article class="entry">
+      <div class="entry-head">
+        <h3 class="entry-title">Système de parking intelligent</h3>
+        <span class="entry-date">Arduino Uno · C/C++ · capteurs</span>
+      </div>
       <ul>
         <li>Détection des véhicules par capteurs à ultrasons et commande automatique de la barrière par servomoteur.</li>
         <li>Affichage en temps réel des places disponibles sur un écran LCD I2C, programmé en C/C++.</li>
       </ul>
-    </div>
+    </article>
   </section>
 
-  <section>
+  <section class="reveal">
     <h2>Compétences techniques</h2>
-    <p class="skill"><b>Cybersécurité :</b> Snort (IDS/IPS), écriture de règles de détection ; initiation à Active Directory, aux GPO et à Kaspersky ; bases de cryptographie.</p>
-    <p class="skill"><b>Réseaux :</b> TCP/IP, analyse de trafic, détection de scans de ports.</p>
-    <p class="skill"><b>Programmation :</b> Python, C (pointeurs, allocation dynamique, structures de données), C/C++ Arduino.</p>
-    <p class="skill"><b>Web et données :</b> HTML, CSS, JavaScript, API REST ; bases en PHP ; SQL, SQLite.</p>
-    <p class="skill"><b>Systèmes et outils :</b> Linux/Ubuntu, Bash, WSL, Git, GitHub, Visual Studio Code.</p>
+    <dl class="skills">
+      <dt>Cybersécurité</dt>
+      <dd>Snort (IDS/IPS), écriture de règles de détection ; initiation à Active Directory, aux GPO et à Kaspersky ; bases de cryptographie.</dd>
+      <dt>Réseaux</dt>
+      <dd>TCP/IP, analyse de trafic, détection de scans de ports.</dd>
+      <dt>Programmation</dt>
+      <dd>Python, C (pointeurs, allocation dynamique, structures de données), C/C++ Arduino.</dd>
+      <dt>Web et données</dt>
+      <dd>HTML, CSS, JavaScript, API REST ; bases en PHP ; SQL, SQLite.</dd>
+      <dt>Systèmes et outils</dt>
+      <dd>Linux/Ubuntu, Bash, WSL, Git, GitHub, Visual Studio Code.</dd>
+    </dl>
   </section>
 
-  <section>
+  <section class="reveal">
     <h2>Langues</h2>
-    <p class="langues"><span><b>Français :</b> courant</span><span class="sep">|</span><span><b>Anglais :</b> intermédiaire</span><span class="sep">|</span><span><b>Arabe :</b> langue maternelle</span></p>
+    <ul class="langues">
+      <li><b>Français</b> courant</li>
+      <li><b>Anglais</b> intermédiaire</li>
+      <li><b>Arabe</b> langue maternelle</li>
+    </ul>
   </section>
 
 </main>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script src="script.js"></script>
 </body>
 </html>
